@@ -44,8 +44,8 @@ Do this before you add any shares. What you enter in Safari doesn't move across 
 
 1. **Look along the timeline.** Each row is a share. Blue is a time to look at buying, pale blue is holding and orange is a time to look at selling. Striped bars are estimated dates.
 2. **Tap a bar.** You'll see why that window exists and what to check. Tick each check, and only act if they all pass.
-3. **Choose your shares.** You start with a few to watch. **Watchlist** has more, and you can add your own. You can also follow a pie there, such as a Trading 212 pie you might copy, by typing in its shares and percentages.
-4. **Add what you own,** if you like. In **Portfolio**, tap **Add shares** and choose your Trading 212 "Activity statement" PDF, or open a share and tap **I own this**. Each share then gets a plan that fits what you hold.
+3. **Choose your shares.** You start with a few to watch. **Watchlist** has more, and you can add your own. You can also follow a pie there, such as one a friend sent you: use a screenshot of its **Holdings** list in Trading 212, or its CSV file.
+4. **Add what you own,** if you like. In **Portfolio**, tap **Add shares** and choose your Trading 212 "Activity statement" PDF or a pie's CSV file, or open a share and tap **I own this**. Each share then gets a plan that fits what you hold.
 5. **Watch the blue bar at the top.** Swipe it for your next dates. Tap the coin for a tip, or drag it down and try to catch it.
 
 The three dots at the top have night mode, backups and **Share Kairos**. Once you've added shares, there's also **Hide amounts**, for sharing a screenshot.
@@ -65,7 +65,7 @@ Kairos gets prices from Yahoo Finance, which doesn't let web pages read them. Th
 
 ## Your information
 
-- **It stays on your device.** There's no account, and nobody else can see what you enter, including whoever sent you the link.
+- **It stays on your device.** There's no account, and nobody else can see what you enter, including whoever sent you the link. Kairos reads your files and screenshots on the device, and doesn't send them anywhere.
 - **Save a backup now and then,** from the three dots. Deleting Kairos deletes what you've entered.
 - **Kairos updates itself,** with nothing to download. Everything you've entered stays. Once in a while the app itself changes, and then Kairos asks you to install it again.
 - **You can delete the file you downloaded** once Kairos is installed.
