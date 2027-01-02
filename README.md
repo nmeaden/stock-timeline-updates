@@ -10,7 +10,7 @@ Kairos is a free planner for shares. See the key dates for 2027, what a share mi
 
 ## Android
 
-<a href="https://github.com/nmeaden/stock-timeline-updates/raw/main/Kairos-0.9.3.apk"><img src="images/download.svg" alt="Download for Android" width="310"></a>
+<a href="https://github.com/nmeaden/stock-timeline-updates/raw/main/Kairos-0.9.4.apk"><img src="images/download.svg" alt="Download for Android" width="310"></a>
 
 1. On your phone, tap the button above. If your browser warns you about the file, choose to download it anyway.
 2. Open the file when it finishes. It's in your **Downloads** if you miss the notification.
@@ -44,7 +44,7 @@ Do this before you add any shares. What you enter in Safari doesn't move across 
 
 1. **Look along the timeline.** Each row is a share. Blue is a time to look at buying, pale blue is holding and orange is a time to look at selling. Striped bars are estimated dates.
 2. **Tap a bar.** You'll see why that window exists and what to check. Tick each check, and only act if they all pass.
-3. **Choose your shares.** You start with a few to watch. **Watchlist** has more, and you can add your own.
+3. **Choose your shares.** You start with a few to watch. **Watchlist** has more, and you can add your own. You can also follow a pie there, such as a Trading 212 pie you might copy, by typing in its shares and percentages.
 4. **Add what you own,** if you like. In **Portfolio**, tap **Add shares** and choose your Trading 212 "Activity statement" PDF, or open a share and tap **I own this**. Each share then gets a plan that fits what you hold.
 5. **Watch the blue bar at the top.** Swipe it for your next dates. Tap the coin for a tip, or drag it down and try to catch it.
 
