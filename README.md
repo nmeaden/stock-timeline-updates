@@ -1,5 +1,80 @@
-# Kairos updates
+<img src="images/kairos.svg" alt="Kairos, know your moment" width="640">
 
-The app, web page and research for Kairos (formerly Stock Timeline): 2027 dates for a list of stocks, why each matters and what to check first.
+Kairos is a free planner for buying and selling shares in 2027. It puts the dates that matter on one timeline, says why each one matters, and lists what to check before you do anything.
 
-General research, not regulated financial advice. Dates marked estimated are not announced yet.
+**Which phone do you have?** Tap it to see how to install Kairos.
+
+<a href="#android"><img src="images/android.svg" alt="Android" width="310"></a> <a href="#iphone-and-ipad"><img src="images/iphone.svg" alt="iPhone or iPad" width="310"></a>
+
+<img src="images/screens.png" alt="The timeline, the checks for one share, and the list of what is coming up" width="640">
+
+## Android
+
+<a href="https://github.com/nmeaden/stock-timeline-updates/raw/main/Kairos-0.9.0.apk"><img src="images/download.svg" alt="Download for Android" width="310"></a>
+
+1. On your phone, tap the button above. If your browser warns you about the file, choose to download it anyway.
+2. Open the file when it finishes. It's in your **Downloads** if you miss the notification.
+3. The first time, Android asks for permission. Tap **Settings**, turn on **Allow from this source**, then go back.
+4. Tap **Install**, then **Open**.
+
+It works on Android 8 or later. Android gives these warnings for any app that doesn't come from the Play Store.
+
+<details>
+<summary><b>If it won’t install</b></summary>
+
+- **Google Play Protect wants to scan it:** let it. Google hasn't seen the app before, so it checks the file first.
+- **It's blocked on a Samsung:** open **Settings**, then **Security and privacy**, then **Auto Blocker**, and turn it off. You can turn it back on afterwards, but it has to be off to install updates too.
+- **Android can't verify the developer:** Google is bringing in this check during 2027 for apps from outside the Play Store. Use the web app instead: open [this link](https://nmeaden.github.io/stock-timeline-updates/app/) in Chrome, then follow the strip at the top.
+
+</details>
+
+## iPhone and iPad
+
+<a href="https://nmeaden.github.io/stock-timeline-updates/app/"><img src="images/web-app.svg" alt="Open the web app" width="310"></a>
+
+1. Open this page in **Safari**, then tap the button above.
+2. Tap **Share**, the square with an arrow pointing up. If you can't see it, tap the three dots beside the address first.
+3. Scroll down and tap **Add to Home Screen**.
+4. Leave **Open as Web App** switched on, and tap **Add**.
+5. Open **Kairos** from your home screen.
+
+Do this before you add any shares. What you enter in Safari doesn't move across to the home screen.
+
+## How to use it
+
+1. **Look along the timeline.** Each row is a share. Blue is a time to look at buying, pale blue is holding and orange is a time to look at selling. Striped bars are estimated dates.
+2. **Tap a bar.** You'll see why that window exists and what to check. Tick each check, and only act if they all pass.
+3. **Choose your shares.** You start with a few to watch. **Watchlist** has more, and you can add your own.
+4. **Add what you own,** if you like. In **Portfolio**, tap **Add shares** and choose your Trading 212 "Activity statement" PDF, or open a share and tap **I own this**. Each share then gets a plan that fits what you hold.
+5. **Watch the blue bar at the top.** Swipe it for your next dates. Tap the coin for a tip, or drag it down and try to catch it.
+
+The three dots at the top have night mode, backups and **Share Kairos**.
+
+## What's different on the web app
+
+| | Android app | Web app |
+|---|---|---|
+| Timeline, research and valuations | Yes | Yes |
+| Share prices | Looked up a few times a day | Links to Google Finance, and you can type a price in |
+| Price charts | In the app | Links to TradingView |
+| Likely price ranges | Yes | No |
+| Reminders | Yes | No |
+| Works without a signal | Yes | Yes, from your home screen |
+
+Kairos gets prices from Yahoo Finance, which doesn't let web pages read them. That's why the web app can't show them itself.
+
+## Your information
+
+- **It stays on your device.** There's no account, and nobody else can see what you enter, including whoever sent you the link.
+- **Save a backup now and then,** from the three dots. Deleting Kairos deletes what you've entered.
+- **Updates** appear in Kairos when they're ready. Everything you've entered stays.
+
+## Before you act on anything
+
+Kairos is general research written by Claude, an AI. It isn't regulated financial advice, and prices in it aren't live, so check with your broker first. Nobody can reliably predict share prices: in our own tests, no chart pattern did better than luck, and shares that looked cheap didn't go on to do better. Any share can lose money, so only invest what you can afford to lose.
+
+## Reading this on a computer?
+
+Point your phone's camera at this to open the page there.
+
+<img src="images/qr.svg" alt="QR code that opens this page" width="180">

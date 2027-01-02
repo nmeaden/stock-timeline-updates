@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Get Kairos</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="{{ site.description }}">
+<meta name="theme-color" content="#2145e6">
+<meta property="og:title" content="{{ site.title }}">
+<meta property="og:description" content="{{ site.description }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ site.url }}{{ site.baseurl }}/">
+<meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/images/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="app/icons/192.png">
+<style>
+@font-face{font-family:Figtree;src:url(images/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light dark;--bg:#fff;--ink:#10131c;--mute:#5b6170;--line:#e7e9f1;--panel:#f3f4fa;--act:#2145e6}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1320;--ink:#eef1fb;--mute:#a6aec3;--line:#272e42;--panel:#181e2e;--act:#93a8ff}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:20px 20px 64px}
+img{max-width:100%;height:auto;vertical-align:top}
+p{margin:14px 0}
+h2{font-size:28px;line-height:1.15;font-weight:800;letter-spacing:-.02em;margin:52px 0 12px;scroll-margin-top:16px}
+a{color:var(--act)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--act);outline-offset:3px;border-radius:12px}
+p>a>img{transition:scale .2s}p>a:active>img{scale:.97}
+@media(max-width:480px){p>a>img{width:100%}}
+main>p:nth-of-type(4){display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+ol{list-style:none;counter-reset:n;padding:0;margin:16px 0}
+ol>li{counter-increment:n;position:relative;padding:7px 0 7px 44px}
+ol>li::before{content:counter(n);position:absolute;left:0;top:6px;width:30px;height:30px;border-radius:50%;background:#2145e6;color:#fff;font-weight:700;font-size:16px;display:grid;place-items:center}
+ul{padding-left:20px}li+li{margin-top:6px}ol>li+li{margin-top:0}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.35}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{width:34%}td:first-child{font-weight:650}
+details{background:var(--panel);border-radius:16px;padding:14px 18px;margin:18px 0}summary{cursor:pointer}
+</style>
+</head>
+<body><main>{{ content }}</main></body>
+</html>
