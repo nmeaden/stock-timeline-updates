@@ -10,7 +10,7 @@ Kairos is a free planner for shares. See the key dates for 2027, what a share mi
 
 ## Android
 
-<a href="https://github.com/nmeaden/stock-timeline-updates/raw/main/Kairos-0.9.5.apk"><img src="images/download.svg" alt="Download for Android" width="310"></a>
+<a href="https://nmeaden.github.io/stock-timeline-updates/Kairos-0.9.5.apk"><img src="images/download.svg" alt="Download for Android" width="310"></a>
 
 1. On your phone, tap the button above. If your browser warns you about the file, choose to download it anyway.
 2. Open the file when it finishes. It's in your **Downloads** if you miss the notification.
@@ -24,6 +24,7 @@ It works on Android 8 or later. Android gives these warnings for any app that do
 
 - **Google Play Protect wants to scan it:** let it. Google hasn't seen the app before, so it checks the file first.
 - **It's blocked on a Samsung:** open **Settings**, then **Security and privacy**, then **Auto Blocker**, and turn it off. You can turn it back on afterwards.
+- **GitHub asks you to sign in:** you don't need an account. Close that page, come back here and tap the button above.
 - **Android can't verify the developer:** Google is bringing in this check during 2027 for apps from outside the Play Store. Use the web app instead: open [this link](https://nmeaden.github.io/stock-timeline-updates/app/) in Chrome, then follow the strip at the top.
 
 </details>
