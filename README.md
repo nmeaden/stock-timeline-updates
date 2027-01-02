@@ -10,7 +10,7 @@ Kairos is a free planner for buying and selling shares in 2027. It puts the date
 
 ## Android
 
-<a href="https://github.com/nmeaden/stock-timeline-updates/raw/main/Kairos-0.9.0.apk"><img src="images/download.svg" alt="Download for Android" width="310"></a>
+<a href="https://github.com/nmeaden/stock-timeline-updates/raw/main/Kairos-0.9.1.apk"><img src="images/download.svg" alt="Download for Android" width="310"></a>
 
 1. On your phone, tap the button above. If your browser warns you about the file, choose to download it anyway.
 2. Open the file when it finishes. It's in your **Downloads** if you miss the notification.
@@ -48,7 +48,7 @@ Do this before you add any shares. What you enter in Safari doesn't move across 
 4. **Add what you own,** if you like. In **Portfolio**, tap **Add shares** and choose your Trading 212 "Activity statement" PDF, or open a share and tap **I own this**. Each share then gets a plan that fits what you hold.
 5. **Watch the blue bar at the top.** Swipe it for your next dates. Tap the coin for a tip, or drag it down and try to catch it.
 
-The three dots at the top have night mode, backups and **Share Kairos**.
+The three dots at the top have night mode, backups and **Share Kairos**. Once you've added shares, there's also **Hide amounts**, for sharing a screenshot.
 
 ## What's different on the web app
 
