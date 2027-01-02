@@ -1,6 +1,6 @@
 <img src="images/kairos.svg" alt="Kairos, know your moment" width="640">
 
-Kairos is a free planner for buying and selling shares in 2027. It puts the dates that matter on one timeline, says why each one matters, and lists what to check before you do anything.
+Kairos is a free planner for shares. See the key dates for 2027, what a share might be worth, and the case for and against it, all in plain English. It’s a planner, not a trading app.
 
 **Which phone do you have?** Tap it to see how to install Kairos.
 
@@ -10,7 +10,7 @@ Kairos is a free planner for buying and selling shares in 2027. It puts the date
 
 ## Android
 
-<a href="https://github.com/nmeaden/stock-timeline-updates/raw/main/Kairos-0.9.2.apk"><img src="images/download.svg" alt="Download for Android" width="310"></a>
+<a href="https://github.com/nmeaden/stock-timeline-updates/raw/main/Kairos-0.9.3.apk"><img src="images/download.svg" alt="Download for Android" width="310"></a>
 
 1. On your phone, tap the button above. If your browser warns you about the file, choose to download it anyway.
 2. Open the file when it finishes. It's in your **Downloads** if you miss the notification.

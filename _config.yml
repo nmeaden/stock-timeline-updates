@@ -1,6 +1,6 @@
 # The install page is README.md inside _layouts/default.html, so the page and the guide on GitHub are always the same.
 title: Kairos
-description: "Know your moment. A free planner for buying and selling shares in 2027, for Android and iPhone."
+description: "Kairos is a free planner for shares. See the key dates for 2027, what a share might be worth, and the case for and against it, all in plain English. It’s a planner, not a trading app."
 url: https://nmeaden.github.io
 baseurl: /stock-timeline-updates
 markdown: kramdown

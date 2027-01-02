@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Kairos",
   "short_name": "Kairos",
-  "description": "A planner for buying and selling shares in 2027.",
+  "description": "Kairos is a free planner for shares. See the key dates for 2027, what a share might be worth, and the case for and against it, all in plain English. It’s a planner, not a trading app.",
   "lang": "en-GB",
   "start_url": "./",
   "scope": "./",
