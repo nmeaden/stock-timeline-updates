@@ -6,4 +6,4 @@ baseurl: /stock-timeline-updates
 markdown: kramdown
 kramdown:
   parse_block_html: false
-exclude: [font-LICENSE.txt, read/README.md]
+exclude: [font-LICENSE.txt, read/README.md, read/LICENSE-names]

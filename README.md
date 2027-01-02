@@ -45,9 +45,10 @@ Do this before you add any shares. What you enter in Safari doesn't move across 
 
 1. **Look along the timeline.** Each row is a share. Blue is a time to look at buying, pale blue is holding and orange is a time to look at selling. Striped bars are estimated dates.
 2. **Tap a bar.** You'll see why that window exists and what to check. Tick each check, and only act if they all pass.
-3. **Choose your shares.** You start with a few to watch. **Watchlist** has more, and you can add your own. You can also follow a pie there, such as one a friend sent you: use a screenshot of its **Holdings** list in Trading 212, or its CSV file.
+3. **Choose your shares.** You start with a few to watch. **Watchlist** has more, and **Add a stock** finds almost any share or fund in the UK, US, Canada and Europe by name. You can also follow a pie there, such as one a friend sent you: use a screenshot of its **Holdings** list in Trading 212, or its CSV file.
 4. **Add what you own,** if you like. In **Portfolio**, tap **Add shares** and choose your Trading 212 "Activity statement" PDF or a pie's CSV file, or open a share and tap **I own this**. Each share then gets a plan that fits what you hold.
-5. **Watch the blue bar at the top.** Swipe it for your next dates. Tap the coin for a tip, or drag it down and try to catch it.
+5. **Ask your own AI about the rest.** Kairos has researched some shares itself. For any other, open it and tap **Ask your own AI**. Kairos writes a question for ChatGPT, Claude, Gemini or another AI that can search the web. Paste its answer back in, check it, and the dates and facts go on your timeline.
+6. **Watch the blue bar at the top.** Swipe it for your next dates. Tap the coin for a tip, or drag it down and try to catch it.
 
 The three dots at the top have night mode, backups and **Share Kairos**. Once you've added shares, there's also **Hide amounts**, for sharing a screenshot.
 
@@ -67,6 +68,7 @@ Kairos gets prices from Yahoo Finance, which doesn't let web pages read them. Th
 ## Your information
 
 - **It stays on your device.** There's no account, and nobody else can see what you enter, including whoever sent you the link. Kairos reads your files and screenshots on the device, and doesn't send them anywhere.
+- **A question for your AI** has only the names and codes of up to three shares. It doesn't say who you are or what you own.
 - **Save a backup now and then,** from the three dots. Deleting Kairos deletes what you've entered.
 - **Kairos updates itself,** with nothing to download. Everything you've entered stays. Once in a while the app itself changes, and then Kairos asks you to install it again.
 - **You can delete the file you downloaded** once Kairos is installed.
@@ -74,6 +76,8 @@ Kairos gets prices from Yahoo Finance, which doesn't let web pages read them. Th
 ## Before you act on anything
 
 Kairos is general research written by Claude, an AI. It isn't regulated financial advice, and prices in it aren't live, so check with your broker first. Nobody can reliably predict share prices: in our own tests, no chart pattern did better than luck, and shares that looked cheap didn't go on to do better. Any share can lose money, so only invest what you can afford to lose.
+
+An answer you bring back from your own AI isn't checked by Kairos, and it's marked that way. Kairos throws out dates that can't be right and anything without a source, but it can't tell whether a page really says what the AI claims. Open the source before you rely on it.
 
 ## Reading this on a computer?
 
